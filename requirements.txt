@@ -1,0 +1,6 @@
+numpy<2
+pillow>=10
+faster-whisper>=1.0
+edge-tts>=6.1
+playwright>=1.45
+requests>=2.31

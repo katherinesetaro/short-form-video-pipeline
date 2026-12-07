@@ -1,0 +1,9 @@
+{
+  "name": "Example Co",
+  "slug": "example-co",
+  "wordmark": "EXAMPLE CO",
+  "spoken": {"EXAMPLE CO": "Example Company"},
+  "colors": {"bg": [8, 22, 46], "glow": [78, 56, 16], "accent": [242, 181, 68], "text": [255, 255, 255], "dim": [92, 108, 138], "on_accent": [8, 22, 46]},
+  "pill_default": "example.com",
+  "step_label": "STEP"
+}
